@@ -12,7 +12,7 @@
   />
 </head>
 
-<body class="min-h-screen w-full bg-gradient-to-br from-[#1B1E2C] to-[#0F111A] text-white font-sans">
+<body class="min-h-screen w-full bg-gradient-to-br from-[#1B1E2C] to-[#0F111A] text-white font-sans" id="xv">
     <!-- <div class="w-[100%]">
     <img src="assets/Group 1.png" width="auto" height="auto" alt="">
     <img src="assets/Group 2.png" width="auto" height="auto" alt="">
@@ -26,7 +26,7 @@
         <span class="self-center text-xl text-heading font-semibold whitespace-nowrap">Dark Weather</span>
     </a>
     <div class="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
-        <button type="button" class="text-white bg-brand hover:bg-brand-strong box-border border border-transparent focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-3 py-2 focus:outline-none bg-black">Get started</button>
+        <button type="button" class="text-white bg-brand hover:bg-brand-strong box-border border border-transparent  focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-3 py-2 focus:outline-none bg-black hover:bg-[#F4320B] rounded-[20px]" id="kj" onclick="bn()" >Dark Mode</button>
         <button data-collapse-toggle="navbar-sticky" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-sticky" aria-expanded="false">
             <span class="sr-only">Open main menu</span>
             <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
@@ -85,9 +85,9 @@
         <div class="flex flex-col absolute bg-[#24353E] w-[355px] h-[486px] pt-[200px] rounded-[20px]">
             <div class="absolute top-[-150px] right-[-100px] "><img class="drop-shadow-xl/50" src="assets/Group 3 (1).png" w-[288px] h-[232px] alt="image here">
             </div>
-            <div class="static flex flex-col items-start mx-auto w-max gap-[5px] "><h1 class="text-[40px] font-medium">KARACHI <span class="font-light">35°C</span> </h1>
-                 <h3 class="text-[25px] ">wind speed : 11 km</h3>
-                 <h2 class="text-[25px]">Tuesday : 19:52</h2>
+            <div class="static flex flex-col items-start mx-auto w-max gap-[5px] "><h1 class="text-[40px] font-medium">KARACHI <span class="font-light" id="degree_1">35°C</span> </h1>
+                 <h3 class="text-[25px] " >wind speed : <span class="wind_speed">11</span>Kph</h3>
+                 <h2 class="text-[25px]">Tuesday : <span id="time">19:52</span></h2>
                  <h2 class="text-[25px]">Cloudy</h2>
             </div>
         </div>
@@ -96,9 +96,9 @@
         <div class="flex flex-col absolute bg-[#24353E] w-[355px] h-[486px] pt-[200px] rounded-[20px]">
             <div class="absolute top-[-150px] right-[-100px] "><img class="drop-shadow-xl/50" src="assets/Group 3 (2).png" w-[288px] h-[232px] alt="image here">
             </div>
-            <div class="static flex flex-col items-start mx-auto w-max gap-[5px] "><h1 class="text-[40px] font-medium">LAHORE <span class="font-light">35°C</span> </h1>
-                 <h3 class="text-[25px] ">wind speed : 11 km</h3>
-                 <h2 class="text-[25px]">Tuesday : 19:52</h2>
+            <div class="static flex flex-col items-start mx-auto w-max gap-[5px] "><h1 class="text-[40px] font-medium">LAHORE <span class="font-light" id="degree_2">35°C</span> </h1>
+                 <h3 class="text-[25px] " >wind speed : <span class="wind_speed_2">11</span>Kph</h3>
+                 <h2 class="text-[25px]">Tuesday : <span id="time_1">19:52</span></h2>
                  <h2 class="text-[25px]">Sunny</h2>
             </div>
         </div>
@@ -107,10 +107,10 @@
         <div class="flex flex-col absolute bg-[#24353E] w-[355px] h-[486px] pt-[200px] rounded-[20px]">
             <div class="absolute top-[-70px] right-[-32px] "><img class="drop-shadow-xl/50" src="assets/Group 3 (3).png" w-[288px] h-[232px] alt="image here">
             </div>
-            <div class="static flex flex-col items-start mx-auto w-max gap-[5px] "><h1 class="text-[40px] font-medium">ISLAMABAD <span class="font-light">35°C</span> </h1>
-                 <h3 class="text-[25px] ">wind speed : 11 km</h3>
-                 <h2 class="text-[25px]">Tuesday : 19:52</h2>
-                 <h2 class="text-[25px]">Rainy</h2>
+            <div class="static flex flex-col items-start mx-auto w-max gap-[5px]"><h1 class="text-[40px] font-medium">ISLAMABAD <span class="font-light" id="degree_3">35°C</span> </h1>
+                 <h3 class="text-[25px] pl-[20px]" >wind speed : <span class="wind_speed_3">11</span>Kph</h3>
+                 <h2 class="text-[25px] pl-[20px]">Tuesday : <span id="time_2">19:52</span></h2>
+                 <h2 class="text-[25px] pl-[20px]">Rainy</h2>
             </div>
         </div>
     </div>
