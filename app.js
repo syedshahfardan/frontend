@@ -1,11 +1,10 @@
 const Api_key="?key=215cc4d747c74acebb7201904262005";
-let URL="http://api.weatherapi.com/v1";
+let URL="https://api.weatherapi.com/v1";
 let current_weather="/current.json";
 let param="&q=karachi";
 let link=`${URL}${current_weather}${Api_key}${param}`;
 let data=fetch(link);
 let ws;
-f1()
 function f1(){
     data.then((resolved)=>{
     return resolved.json();
@@ -107,6 +106,43 @@ function bn(){
         xp.classList.add(`bg-gradient-to-br`,`from-[#1B1E2C]`,`to-[#0F111A]`)
 
     }
+}
+// f5();
+function f5(ev){
+    let search=document.getElementById(`search`);
+    let text=''
+    if(ev.key==="Enter"){
+        text=search.value;
+        console.log(text);
+        let param="&q="+text.toString();
+    let link=`${URL}${current_weather}${Api_key}${param}`;
+    let data=fetch(link);
+    
+    data.then((resolved)=>{
+        return resolved.json();
+    })
+    .then((resolved)=>{
+        ws=resolved.current.wind_mph;
+        let wind_speed=document.getElementsByClassName(`wind_speed`);
+        wind_speed[0].innerHTML=ws
+        wind_speed[0].classList.add(`pr-[5px]`)
+        let temp_1=document.getElementById(`degree_1`)
+        temp_1.innerHTML=`${resolved.current.temp_c}&deg;C`;
+        let time_1=document.getElementById(`time`);
+        let date=new Date(resolved.location.localtime)
+        let cleanTime = date.toLocaleTimeString( 'en-US', {
+            hour: '2-digit',
+            minute: '2-digit',
+            hour12: true}
+        );
+        time_1.innerHTML=cleanTime;
+        window.location.href="file:///C:/Users/Faraz/Desktop/frontend/weather.html"
+})
+.catch((error)=>{
+    console.log("Error: ",error);
+})
+    }
+
 }
 
 window.addEventListener('DOMContentLoaded',f1);
